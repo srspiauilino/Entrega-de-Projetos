@@ -1,19 +1,15 @@
 # Entrega-de-Projetos
-Projeto de estudo sobre ataques de força bruta, Medusa, vulnerabilidades e medidas de prevenção.
-
-Auditoria de Segurança: Ataques de Força Bruta com Medusa
+Projeto de estudo focado em ataques de força bruta, análise da ferramenta Medusa, vulnerabilidades em serviços de rede e medidas de prevenção contra acessos não autorizados.
 
 Sobre o projeto
 
-Este projeto foi desenvolvido como parte de um desafio da DIO (Digital Innovation One), com o objetivo de estudar ataques de força bruta, compreender o funcionamento da ferramenta Medusa e analisar estratégias de prevenção contra tentativas de acesso não autorizado.
+Desenvolvido no âmbito de um desafio da DIO (Digital Innovation One), este trabalho documenta os fundamentos teóricos e os conceitos práticos abordados em aula sobre mecanismos de autenticação, exposição de serviços e defesa em profundidade.
 
-O estudo aborda conceitos de autenticação, vulnerabilidades em serviços de rede e mecanismos de proteção utilizados na segurança da informação.
+Modalidade: Estudo teórico e documentação técnica baseada em demonstrações em aula.
 
-Modalidade: estudo teórico e documentação técnica.
+Ambiente conceitual: Kali Linux, Medusa, FTP, DVWA e SMB.
 
-Ambiente: exemplos conceituais de Kali Linux, Medusa, FTP, DVWA e SMB.
-
-Execução prática: não foram realizadas tentativas de autenticação nem testes de invasão. Os cenários são apresentados para fins educacionais.
+Execução prática: Não foram executadas tentativas reais de autenticação, exploração ou testes de invasão contra alvos. Todos os cenários e comandos têm caráter estritamente educacional e defensivo.
 
 ---
 
@@ -71,9 +67,9 @@ Entre suas ferramentas estão:
 ---
 4. Conhecendo a ferramenta Medusa
 
-Medusa é uma ferramenta de código aberto utilizada para testar a segurança de autenticação em diferentes serviços de rede.
+Medusa é uma ferramenta de código aberto voltada à auditoria e ao teste de resistência de mecanismos de autenticação em serviços de rede — como FTP, SMB, SSH, HTTP e bases de dados —, suportando execução paralela para simular cenários de força bruta.
 
-Ela permite avaliar a resistência de mecanismos de autenticação em ambientes controlados e autorizados.
+Em contextos educacionais e de segurança ofensiva autorizada, ele ajuda a identificar credenciais fracas, ausência de bloqueio de tentativas e falhas de configuração em ambientes isolados, reforçando a importância de controles como MFA, rate limiting e monitoramento.
 
 Serviços que podem ser avaliados
 
